@@ -68,6 +68,10 @@ Tested outside the game only. Look at:
 7. Smoking: the animation and the effect.
 8. The pay, the prices and the heat numbers.
 
+## 1.0.1: fixes
+- The money of a sale or a refund is no longer lost when the owner leaves the server at that moment. Needs rsg-core 2.24.0.
+- Unused styles are gone.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
