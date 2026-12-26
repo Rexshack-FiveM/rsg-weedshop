@@ -37,7 +37,7 @@ Version 1.0.0. Places come from the game's scripts `am_mp_sb_weed_shop.c` and `f
 - The history on the page never shows who sold farm bags.
 - A round takes five bags at the start. What was not delivered comes back when it is cancelled, not when the van is lost.
 - When the owner's character is deleted, the shop is for sale again.
-- The room is shared with the game's helicopter tours. rsg-weedshop switches the furniture for whoever is inside. A private camera of rsg-cctv that somebody watches from elsewhere can show the other furniture.
+- The room is shared with rsg-helitours, which has a world of its own for it. rsg-weedshop switches the furniture for whoever is inside. A private camera of rsg-cctv that somebody watches from elsewhere can show the other furniture.
 
 ## Money (rsg-economy)
 `shop:weedshop` (the shop and joints), `service:weedshop_upgrade`, `refund:weedshop`, `business:weedshop` (into and out of the safe), `job:weedshop` (delivery rounds, in the automatic balance at $900 an hour), `crime:weedshop` (farm bags; dirty money because the reason starts with `crime:`, see `Config.DirtyMoney` in rsg-core). An officer's reward is `job:police`.
