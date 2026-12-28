@@ -32,6 +32,9 @@ Channel `weedshop`: `set rsg_webhook_weedshop "https://discord.com/api/webhooks/
 - The money of a sale or a refund is no longer lost when the owner leaves the server at that moment. Needs rsg-core 2.24.0.
 - Unused styles are gone.
 
+## 1.1.0: smoking with rsg-smoking
+When rsg-smoking runs, it takes over smoking the joints: players can walk or sit in a car meanwhile, and others see the smoke. `Config.Joint` still sets the price and how many one bag makes; how long it lasts and how it feels is then set in rsg-smoking. Without rsg-smoking nothing changes.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

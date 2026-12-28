@@ -128,7 +128,15 @@ W.on('sellBags', function(src, count, shown)
 end)
 
 ---------------------------------------------------------------- smoking
+-- rsg-smoking does this when it runs and the joint is set up for it.
+local function elsewhere()
+    if not up('rsg-smoking') then return false end
+    local def = inv:Items(N.name)
+    return def ~= nil and def.use ~= nil and def.use.serverEvent == 'rsg-smoking:server:use'
+end
+
 local function smoke(src)
+    if elsewhere() then return end
     if smoked[src] and os.time() - smoked[src] < N.wait then return W.notify(src, 'err_wait', 'info') end
     local cid, err = W.who(src)
     if not cid then return W.notify(src, err, 'error') end
