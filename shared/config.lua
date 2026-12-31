@@ -81,6 +81,7 @@ Config.Raid = {
 Config.Reputation = { round = { citizen = 2 }, farm = { street = 1, citizen = -1 }, farmFrom = 20, farmMinutes = 60 }
 
 Config.Blip = { sprite = 140, colour = 2, scale = 0.8 } -- everybody sees it. false for none
+Config.BlipOwner = '%s (%s)' -- name on the map once it has an owner: the business, then the owner. false leaves the owner out
 
 Config.LogRows = 30          -- lines of history on the page
 Config.LogKeepDays = 30

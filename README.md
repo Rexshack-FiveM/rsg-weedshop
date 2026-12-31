@@ -35,6 +35,9 @@ Channel `weedshop`: `set rsg_webhook_weedshop "https://discord.com/api/webhooks/
 ## 1.1.0: smoking with rsg-smoking
 When rsg-smoking runs, it takes over smoking the joints: players can walk or sit in a car meanwhile, and others see the smoke. `Config.Joint` still sets the price and how many one bag makes; how long it lasts and how it feels is then set in rsg-smoking. Without rsg-smoking nothing changes.
 
+## 1.2.0: the owner on the map
+The icon on the map shows who owns the business: Smoke on the Water (Mia Jones). It changes for everybody online as soon as it is bought, sold or taken back. `Config.BlipOwner` sets how it is written; `false` leaves the owner out.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

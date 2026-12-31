@@ -1,6 +1,6 @@
 # rsg-weedshop: documentation
 
-Version 1.0.0. Places come from the game's scripts `am_mp_sb_weed_shop.c` and `fm_content_weed_shop_delivery.c`. The customers' addresses are not in those scripts; they are addresses of the game's pizza deliveries, also used by rsg-pizza. The server decides about money, stock, places, times and heat; the client shows them.
+Version 1.2.0. Places come from the game's scripts `am_mp_sb_weed_shop.c` and `fm_content_weed_shop_delivery.c`. The customers' addresses are not in those scripts; they are addresses of the game's pizza deliveries, also used by rsg-pizza. The server decides about money, stock, places, times and heat; the client shows them.
 
 ## Files
 | File | What it does |
@@ -74,6 +74,9 @@ Tested outside the game only. Look at:
 
 ## 1.1.0: smoking with rsg-smoking
 When rsg-smoking runs, it takes over smoking the joints: players can walk or sit in a car meanwhile, and others see the smoke. `Config.Joint` still sets the price and how many one bag makes; how long it lasts and how it feels is then set in rsg-smoking. Without rsg-smoking nothing changes.
+
+## Owner on the map (1.2.0)
+The icon on the map shows who owns the business: Smoke on the Water (Mia Jones). It changes for everybody online as soon as it is bought, sold or taken back. `Config.BlipOwner` sets how it is written; `false` leaves the owner out. The server sends the name saved with the purchase (`owner_name`). Not tested in game yet.
 
 ## Support
 - https://buymeacoffee.com/rexshack

@@ -95,6 +95,10 @@ local function blip(at, look, text, short)
     EndTextCommandSetBlipName(b)
     return b
 end
+-- The name on the map of a business with an owner.
+local function named(label, owner)
+    return Config.BlipOwner and owner and Config.BlipOwner:format(label, (owner:gsub('~', ''))) or label
+end
 local shop
 local function drop() if shop and DoesBlipExist(shop) then RemoveBlip(shop) end shop = nil end
 
@@ -102,7 +106,7 @@ RegisterNetEvent('rsg-weedshop:client:mine', function(m)
     if m.warrant and not C.warrant then SetNewWaypoint(Places.door.x, Places.door.y) end
     C.role, C.owned, C.warrant = m.role, m.owned, m.warrant == true
     drop()
-    if m.owned ~= nil and Config.Blip then shop = blip(Places.door, Config.Blip, L(C.owned and 'shop_name' or 'blip_sale'), true) end
+    if m.owned ~= nil and Config.Blip then shop = blip(Places.door, Config.Blip, C.owned and named(L('shop_name'), m.owner) or L('blip_sale'), true) end
 end)
 
 local up = vector3(0.0, 0.0, 1.0)

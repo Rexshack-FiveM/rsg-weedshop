@@ -162,7 +162,7 @@ end
 ---------------------------------------------------------------- players
 function W.sendMine(src)
     local cid = core:GetCitizenId(src)
-    if cid then TriggerClientEvent('rsg-weedshop:client:mine', src, { role = W.role(cid), owned = W.owned(), warrant = W.mayRaid(src) }) end
+    if cid then TriggerClientEvent('rsg-weedshop:client:mine', src, { role = W.role(cid), owned = W.owned(), owner = W.owned() and W.ownerName or nil, warrant = W.mayRaid(src) }) end
 end
 local function arrived(src)
     local cid = core:GetCitizenId(src)
